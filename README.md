@@ -1,15 +1,28 @@
 
-# Hi, I'm Semini Nimesha 👋
+<div align="center">
+
+# Semini Nimesha
 
 ### IT Undergraduate | Sri Lanka 🇱🇰
 
-I'm an IT undergraduate interested in software development, databases, computer systems, and modern technologies.
+Interested in Software Development, Databases, Computer Systems and Modern Technologies.
 
-I enjoy building practical projects, learning new technologies, and improving my problem-solving skills.
+[![GitHub](https://img.shields.io/badge/GitHub-Semini2003-181717?style=flat-square&logo=github)](https://github.com/Semini2003)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/semini-nimesha-1435892ab/)
+
+</div>
 
 ---
 
-### Technical Interests
+## About Me
+
+- 🎓 IT Undergraduate at SLIIT, Sri Lanka
+- 💻 Interested in software development and technology
+- 🌱 Continuously learning programming and modern technologies
+- 🚀 Building practical software projects
+- 🤝 Interested in collaboration and gaining experience
+
+## Technical Interests
 
 - Software Development
 - Full Stack Web Development
@@ -18,7 +31,7 @@ I enjoy building practical projects, learning new technologies, and improving my
 - Cybersecurity
 - Cloud Computing
 
-### Technologies & Tools
+## Technologies & Tools
 
 **Programming Languages**
 
@@ -26,7 +39,7 @@ I enjoy building practical projects, learning new technologies, and improving my
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
-**Frontend**
+**Frontend Development**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
@@ -38,7 +51,7 @@ I enjoy building practical projects, learning new technologies, and improving my
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 
-**Tools**
+**Development Tools**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
@@ -47,30 +60,58 @@ I enjoy building practical projects, learning new technologies, and improving my
 
 ---
 
-### Featured Project
+## Featured Project
 
-**[Aqua-World](https://github.com/Semini2003/Aqua-World)**
+### [Aqua-World](https://github.com/Semini2003/Aqua-World)
 
-An ornamental fish online store with a customer shopping experience and admin dashboard.
+An ornamental fish online store featuring customer shopping and an admin dashboard.
 
 **Tech Stack:** Spring Boot | React | SQL Server
 
 ---
 
-### GitHub Statistics
+## GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Semini2003&show_icons=true&hide_border=true&theme=default)
+<div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Semini2003&layout=compact&hide_border=true&theme=default)
+### 🔥 Contribution Streak
+
+<table>
+<tr>
+<td align="center" bgcolor="#0D1117">
+
+<img src="https://streak-stats.demolab.com/?user=Semini2003&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=FF7B72&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" width="100%" />
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+### GitHub Overview
+
+<img src="https://github-readme-stats.vercel.app/api?username=Semini2003&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=FF7B72" width="85%" />
+
+<br/>
+
+### Most Used Languages
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Semini2003&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" width="85%" />
+
+</div>
 
 ---
 
-### Connect With Me
+## Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/semini-nimesha-1435892ab/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-Semini2003-181717?style=flat&logo=github&logoColor=white)](https://github.com/Semini2003)
+- **GitHub:** [@Semini2003](https://github.com/Semini2003)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/semini-nimesha-1435892ab/)
+- **Email:** semininimesha16004@gmail.com
 
 ---
+
+<div align="center">
 
 *Always learning, building, and growing.*
+
+</div>
