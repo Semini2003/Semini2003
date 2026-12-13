@@ -1,68 +1,75 @@
 
 <div align="center">
 
-<h3>Semini Nimesha</h3>
+**Semini Nimesha**
 
-<p><sub>IT Undergraduate | Sri Lanka 🇱🇰</sub></p>
+**IT Undergraduate | Sri Lanka 🇱🇰**
 
-<p><sub>Interested in Software Development, Databases, Computer Systems and Modern Technologies.</sub></p>
+<sub>Interested in Software Development, Databases, Computer Systems and Modern Technologies.</sub>
 
 </div>
 
 ---
 
-<h3>About Me</h3>
+**About Me**
 
-<p><sub>
-I am an IT Undergraduate at SLIIT, interested in learning new technologies and developing my technical knowledge.
-</sub></p>
+<sub>
+- IT Undergraduate at SLIIT.
+- Interested in learning new technologies.
+- Exploring different areas of Information Technology.
+</sub>
 
-<h3>Technical Interests</h3>
+**Technical Interests**
 
-<p><sub>
-Software Development • Full Stack Web Development • Databases • Computer Systems & Networking • Cybersecurity • Cloud Computing • Linux
-</sub></p>
+<sub>
+- Software Development
+- Databases
+- Computer Systems & Networking
+- Cybersecurity
+- Cloud Computing
+- Linux
+</sub>
 
-<h3>Technologies & Tools</h3>
+**Technologies & Tools**
 
-<p><sub>
-Java • Python • JavaScript • HTML • CSS • React • Spring Boot • MySQL • Microsoft SQL Server • Git • GitHub • IntelliJ IDEA • VS Code
-</sub></p>
+<sub>
+- Java | Python | JavaScript
+- HTML | CSS | React
+- Spring Boot
+- MySQL | Microsoft SQL Server
+- Git | GitHub
+- IntelliJ IDEA | VS Code
+</sub>
 
-<h3>Featured Project</h3>
+**Featured Project**
 
 **Aqua-World**
 
-<p><sub>
-An e-commerce web application for premium ornamental fish, developed using React, Spring Boot and SQL Server.
-</sub></p>
+<sub>An e-commerce web application for premium ornamental fish.</sub>
 
-<h3>GitHub Statistics</h3>
+**GitHub Statistics**
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Semini2003&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&text_color=8B949E" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api?username=Semini2003&show_icons=true&theme=transparent&hide_border=true" width="48%" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Semini2003&theme=transparent&hide_border=true" width="48%" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Semini2003&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=8B949E" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Semini2003&layout=compact&theme=transparent&hide_border=true" width="48%" />
 
 </div>
 
 ---
 
-<h3>Connect With Me</h3>
+**Connect With Me**
 
-<p><sub>
-GitHub: <a href="https://github.com/Semini2003">Semini2003</a>
-</sub></p>
-
-<p><sub>
-Email: semininimesha16004@gmail.com
-</sub></p>
+<sub>
+- GitHub: [Semini2003](https://github.com/Semini2003)
+- Email: semininimesha16004@gmail.com
+</sub>
 
 <div align="center">
 
-<sub>Thank you for visiting my profile! ❤️</sub>
+**Thank you for visiting my profile!**
 
 </div>
