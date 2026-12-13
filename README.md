@@ -90,13 +90,13 @@ An ornamental fish online store featuring customer shopping and an admin dashboa
 
 ### GitHub Overview
 
-<img src="https://github-readme-stats.vercel.app/api?username=Semini2003&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=FF7B72" width="85%" />
+<img src="https://github-readme-stats.vercel.app/api?username=Semini2003&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=FF7B72&font_size=14" width="85%" />
 
 <br/>
 
 ### Most Used Languages
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Semini2003&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" width="85%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Semini2003&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&font_size=14" width="85%" />
 
 </div>
 
